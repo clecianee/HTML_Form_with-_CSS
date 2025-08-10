@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fef6f9; /* very light pink */
+    color: #444;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #7a5c92; /* pastel purple */
+    text-align: center;
+}
+
+form, #results {
+    background-color: #fffaf5; /* cream */
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.checkbox-group {
+    margin: 10px 0;
+}
+
+button, .back-btn {
+    background-color: #a3d2ca; /* pastel teal */
+    border: none;
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+button:hover, .back-btn:hover {
+    background-color: #5eaaa8;
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="author" content="Cleciane Oliveira Silva"/>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Class Enrollment</title>
+</head>
+<body>
+<!-- title for the form -->
+<h1>Fill out the form below to sign up for our classes</h1>
+    <form action="results.html" id="enrollmentForm" method="get">
+        <div>
+<!--ask for first name-->
+            <label>
+                First Name
+                <input type="text" name="firstName" id="name" placeholder="First Name" required>
+            </label>
+        </div>
+        <div>
+            <label>
+                Last Name
+                <input type="text" name="lastName" id="lastName" placeholder="Last Name" required>
+            </label>
+        </div>
+<!-- ask for email -->
+        <div>
+            <label>
+                Email
+                <input type="email" name="email" id="email" placeholder="Email" required>
+            </label>
+        </div>
+<!-- ask for age -->
+        <div>
+            <label>
+                Age
+                <input type="number" name="age" id="age" min="18" max="130" step="2" placeholder="Enter Age" required>
+            </label>
+        </div>
+<!-- birthday -->
+        <div>
+            <label>
+                Birthday
+                <input type="date" name="date" id="date" required max="2000-08-10">
+            </label>
+        </div>
+        <div>
+            <label for="phoneNumber">Phone</label>
+                <input type="tel" name="phoneNumber" id="phoneNumber">
+        </div><br>
+<!-- prefered quarter -->
+        <div>
+            Prefered starting quarter
+        </div>
+        <div>
+            <label>
+                Fall
+                <input type="checkbox" name="Fall" id="Fall">
+            </label>
+        </div>
+        <div>
+            <label>
+                Winter
+                <input type="checkbox" name="Winter" id="Winter">
+            </label>
+        </div>
+        <div>
+            <label>
+                Spring
+                <input type="checkbox" name="Spring" id="Spring">
+            </label>
+        </div>        
+        <div>
+            <label>
+                Summer
+                <input type="checkbox" name="Summer" id="Summer">
+            </label>
+        </div><br>
+<!-- ask user if prefers day or night-->
+        <div>
+            Prefered time for classes
+            <label>
+                Day
+                <input type="radio" name="time" id="day" value="Day">
+            </label>
+        </div>
+        <div>
+            <label>
+                Night
+                <input type="radio" name="time" id="night" value="Night">
+            </label>
+        </div>
+<!-- ask user what days they want to take classes -->
+        <div>
+            <label for="preferedDays">Prefered class days</label>
+            <select name="preferedDays" id="preferedDays" multiple>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday" selected="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>                
+            </select>
+        </div>
+<!-- create a password -->
+        <div>
+            <label>
+                Password
+                <input type="password" name="password" id="password" placeholder="Password" required>
+            </label>
+        </div>
+<!-- send suggestions and questions/upload file-->
+        <div>
+                <textarea name="faq" id="faq">Suggestions or questions</textarea>
+                <input type="file" name="fileUpload" id="fileUpload">                
+        </div>
+        <button type="submit">Send</button>
+    </form>
+<!--        <div>
+            <form action="results.html" method="get" enctype="multipart/form-data">
+            </form>
+        </div> -->
+</body>
+</html>
